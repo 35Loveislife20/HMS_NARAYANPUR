@@ -7796,3 +7796,7 @@ select:focus-visible {
     font-size: 18px !important;
   }
 }
+/* Login page: doctor background ke upar HMS watermark hide */
+.hms-watermark {
+  display: none !important;
+}
