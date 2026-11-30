@@ -1,9 +1,10 @@
-import React, { useEffect, useMemo, useRef, useState } from "react";
+﻿import React, { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate } from "react-router-dom";
 import { installRefreshOnBack } from "./Refreshonback";
 import "./Home.css";
 import "./otp-card-theme.css";
+import "./HomeStars.css";
 import ChangePasswordCard from "./ChangePasswordCard";
 import ForgotPasswordCard from "./ForgotPasswordCard";
 import SuccessPopup from "./SuccessPopup";
@@ -1957,6 +1958,7 @@ function Home() {
             <button
               type="button"
               className="step-one-button"
+              style={{ "--sa-logo": "url(\"" + (brand.logo || "/hms-logo.png") + "\")" }}
               onClick={openLogin}
             >
               <span className="step-one-label">

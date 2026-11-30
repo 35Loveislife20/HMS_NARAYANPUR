@@ -1,0 +1,592 @@
+﻿/* Login card: transparent inside, red border and glow */
+.admin-card,
+.admin-card.login-plaque-card {
+  background: transparent !important;
+  border-color: #ff4d6d !important;
+  box-shadow: 0 0 30px rgba(255, 45, 85, 0.45) !important;
+}
+
+.admin-card-title,
+.admin-card-title * {
+  color: #ffffff !important;
+  text-shadow: 0 0 12px rgba(255, 45, 85, 0.7);
+}
+
+.admin-logo-circle {
+  border-color: #ff4d6d !important;
+  box-shadow: 0 0 20px rgba(255, 45, 85, 0.6) !important;
+}
+
+.card-close-button,
+.login-close-top {
+  background: radial-gradient(circle, #ff2d55, #7a0026) !important;
+  border-color: #ff4d6d !important;
+}
+
+.login-form input,
+.login-form select {
+  background: rgba(40, 0, 12, 0.5) !important;
+  border-color: rgba(255, 77, 109, 0.5) !important;
+  color: #ffffff !important;
+}
+
+.login-form label {
+  color: #ffd0d8 !important;
+}
+
+.login-form a {
+  color: #ff7a95 !important;
+}
+
+.login-submit-button {
+  background: linear-gradient(90deg, #b0003a, #ff2d55) !important;
+  border-color: #ff4d6d !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 18px rgba(255, 45, 85, 0.55) !important;
+}
+
+.login-submit-button:hover {
+  filter: brightness(1.1);
+}
+
+.login-message {
+  color: #ffb3c1 !important;
+}
+
+/* Forgot password card: red theme matching background */
+.cpw-card,
+.cpw-card-forced {
+  background: rgba(20, 0, 6, 0.55) !important;
+  border-color: #ff4d6d !important;
+  box-shadow: 0 0 30px rgba(255, 45, 85, 0.45) !important;
+}
+
+.cpw-icon {
+  border-color: #ff4d6d !important;
+  color: #ff7a95 !important;
+  box-shadow: 0 0 18px rgba(255, 45, 85, 0.5) !important;
+}
+
+.cpw-card h2,
+.cpw-card h3,
+.cpw-card label {
+  color: #ffffff !important;
+}
+
+.cpw-subtitle,
+.cpw-hint {
+  color: #ffd0d8 !important;
+}
+
+.cpw-input-wrap {
+  background: rgba(40, 0, 12, 0.5) !important;
+  border-color: rgba(255, 77, 109, 0.5) !important;
+}
+
+.cpw-input-wrap:focus-within {
+  border-color: #ff4d6d !important;
+  box-shadow: 0 0 12px rgba(255, 45, 85, 0.5) !important;
+}
+
+.cpw-submit {
+  background: linear-gradient(90deg, #b0003a, #ff2d55) !important;
+  border-color: #ff4d6d !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 18px rgba(255, 45, 85, 0.55) !important;
+}
+
+.cpw-secondary {
+  color: #ff7a95 !important;
+}
+
+.cpw-message-error {
+  color: #ffb3c1 !important;
+}
+
+/* Video background ko dikhne dena: root aur body transparent */
+html, body, #root {
+  background: transparent !important;
+}
+
+/* Forgot password: backdrop transparent so video shows, red input border */
+.cpw-backdrop {
+  background: rgba(0, 0, 0, 0.15) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.cpw-card input,
+.cpw-card input:focus {
+  border-color: rgba(255, 77, 109, 0.6) !important;
+  outline-color: #ff4d6d !important;
+  box-shadow: none !important;
+}
+
+/* Forgot password khula ho to login card ke saare wrappers hide */
+html:has(.cpw-backdrop) .admin-card-overlay,
+body:has(.cpw-backdrop) .admin-card-overlay,
+html:has(.cpw-backdrop) .admin-card,
+body:has(.cpw-backdrop) .admin-card,
+html:has(.cpw-backdrop) .login-card-overlay-enter,
+body:has(.cpw-backdrop) .login-card-overlay-enter,
+html:has(.cpw-backdrop) .login-plaque-card,
+body:has(.cpw-backdrop) .login-plaque-card {
+  display: none !important;
+}
+
+/* Forgot password card: close (×) button */
+.cpw-card,
+.cpw-card-forced {
+  position: relative !important;
+}
+
+.cpw-close-x {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #ff4d6d;
+  background: radial-gradient(circle, #ff2d55, #7a0026);
+  color: #ffffff;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 5;
+  box-shadow: 0 0 14px rgba(255, 45, 85, 0.6);
+}
+
+.cpw-close-x:hover {
+  filter: brightness(1.15);
+}
+
+/* Super Admin settings wali page background hide: video dikhne do */
+[style*="rgba(0, 10, 7, 0.6)"] {
+  background-image: none !important;
+}
+
+/* HMS LOGIN button: red diamond shine + animated glow */
+button:has(.step-one-label-en) {
+  position: relative !important;
+  overflow: hidden !important;
+  background: linear-gradient(135deg, #ff4d6d 0%, #ff2d55 45%, #7a0026 100%) !important;
+  border: 1px solid #ffd0d8 !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 22px rgba(255, 45, 85, 0.7), inset 0 0 14px rgba(255, 210, 220, 0.35) !important;
+  animation: hms-diamond-glow 2.5s ease-in-out infinite !important;
+}
+
+button:has(.step-one-label-en) .step-one-label-en,
+button:has(.step-one-label-en) span {
+  color: #ffffff !important;
+  text-shadow: 0 0 10px rgba(255, 210, 220, 0.9), 0 0 20px rgba(255, 45, 85, 0.8) !important;
+}
+
+/* Diamond sparkle sweep */
+button:has(.step-one-label-en)::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.85), transparent);
+  transform: skewX(-20deg);
+  animation: hms-diamond-sweep 2.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+/* Icon: red tone + floating sparkle */
+button:has(.step-one-label-en) img {
+  filter: hue-rotate(-45deg) saturate(1.3) drop-shadow(0 0 8px rgba(255, 77, 109, 0.9)) !important;
+  animation: hms-icon-float 2.5s ease-in-out infinite;
+}
+
+@keyframes hms-diamond-glow {
+  0%, 100% { box-shadow: 0 0 16px rgba(255, 45, 85, 0.5), inset 0 0 10px rgba(255, 210, 220, 0.25); }
+  50%      { box-shadow: 0 0 34px rgba(255, 45, 85, 0.95), inset 0 0 18px rgba(255, 210, 220, 0.55); }
+}
+
+@keyframes hms-diamond-sweep {
+  0%   { left: -75%; }
+  60%, 100% { left: 125%; }
+}
+
+@keyframes hms-icon-float {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50%      { transform: translateY(-4px) scale(1.05); }
+}
+
+/* HMS LOGIN button (step-one-button): red diamond shine, icon red */
+.step-one-button {
+  position: relative !important;
+  overflow: hidden !important;
+  background: linear-gradient(135deg, #ff4d6d 0%, #ff2d55 45%, #7a0026 100%) !important;
+  border: 1px solid #ffd0d8 !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 22px rgba(255, 45, 85, 0.7), inset 0 0 14px rgba(255, 210, 220, 0.35) !important;
+  animation: hms-diamond-glow 2.5s ease-in-out infinite !important;
+}
+
+.step-one-button .step-one-label-en,
+.step-one-button .step-one-label-hi,
+.step-one-button .step-one-label {
+  color: #ffffff !important;
+  text-shadow: 0 0 10px rgba(255, 210, 220, 0.9), 0 0 20px rgba(255, 45, 85, 0.8) !important;
+}
+
+.step-one-button::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -75%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.85), transparent);
+  transform: skewX(-20deg);
+  animation: hms-diamond-sweep 2.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.step-one-button .button-arrow,
+.step-one-button .button-arrow svg {
+  color: #ff7a95 !important;
+  stroke: #ff7a95 !important;
+  fill: #ff7a95 !important;
+  filter: drop-shadow(0 0 8px rgba(255, 77, 109, 0.95));
+  animation: hms-icon-float 2.5s ease-in-out infinite;
+}
+
+@keyframes hms-diamond-glow {
+  0%, 100% { box-shadow: 0 0 16px rgba(255, 45, 85, 0.5), inset 0 0 10px rgba(255, 210, 220, 0.25); }
+  50%      { box-shadow: 0 0 34px rgba(255, 45, 85, 0.95), inset 0 0 18px rgba(255, 210, 220, 0.55); }
+}
+
+@keyframes hms-diamond-sweep {
+  0%   { left: -75%; }
+  60%, 100% { left: 125%; }
+}
+
+@keyframes hms-icon-float {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50%      { transform: translateY(-4px) scale(1.05); }
+}
+
+/* Stronger override for HMS LOGIN button (beats Home.css) */
+.step-one-content .step-one-button.step-one-button,
+div .step-one-button.step-one-button,
+html body .step-one-button.step-one-button {
+  background: linear-gradient(135deg, #ff4d6d 0%, #ff2d55 45%, #7a0026 100%) !important;
+  background-image: linear-gradient(135deg, #ff4d6d 0%, #ff2d55 45%, #7a0026 100%) !important;
+  border: 1px solid #ffd0d8 !important;
+  color: #ffffff !important;
+  box-shadow: 0 0 26px rgba(255, 45, 85, 0.8), inset 0 0 14px rgba(255, 210, 220, 0.35) !important;
+}
+
+.step-one-content .step-one-button.step-one-button::before,
+.step-one-content .step-one-button.step-one-button::after {
+  background-image: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.85), transparent) !important;
+}
+
+.step-one-content .step-one-button.step-one-button::before {
+  background-color: transparent !important;
+}
+
+/* Fix: remove stray box above button, keep icon clean red, text white */
+.step-one-button .button-arrow,
+.step-one-content .step-one-button .button-arrow {
+  background: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  animation: none !important;
+}
+
+.step-one-button .button-arrow::before,
+.step-one-button .button-arrow::after,
+.step-one-button .button-arrow svg::before,
+.step-one-button .button-arrow svg::after {
+  display: none !important;
+  content: none !important;
+}
+
+.step-one-button::after {
+  display: none !important;
+}
+
+.step-one-content .step-one-button .step-one-label,
+.step-one-content .step-one-button .step-one-label-en,
+.step-one-content .step-one-button .step-one-label-hi {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-shadow: 0 0 10px rgba(255, 210, 220, 0.9), 0 0 18px rgba(255, 45, 85, 0.8) !important;
+}
+
+.step-one-content .step-one-button .button-arrow svg {
+  stroke: #ff7a95 !important;
+  fill: none !important;
+}
+
+/* Green HMS LOGIN button with HMS logo inside (no shield) */
+.step-one-content .step-one-button.step-one-button {
+  animation: none !important;
+  background: linear-gradient(180deg, #d4ff5a 0%, #9ee60a 60%, #7bc800 100%) !important;
+  border: 1px solid #5fa000 !important;
+  color: #0b1a00 !important;
+  box-shadow: 0 6px 0 #4f8a00, 0 10px 24px rgba(140, 255, 60, 0.35) !important;
+  padding-left: 110px !important;
+  min-height: 84px !important;
+}
+
+.step-one-content .step-one-button.step-one-button::before {
+  content: "" !important;
+  background-image: url("/hms-logo.png") !important;
+  background-color: transparent !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  position: absolute !important;
+  left: 14px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 76px !important;
+  height: 76px !important;
+  animation: none !important;
+}
+
+.step-one-content .step-one-button.step-one-button::after {
+  display: none !important;
+}
+
+.step-one-content .step-one-button .step-one-label,
+.step-one-content .step-one-button .step-one-label-en,
+.step-one-content .step-one-button .step-one-label-hi {
+  color: #0b1a00 !important;
+  -webkit-text-fill-color: #0b1a00 !important;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.5) !important;
+}
+
+.step-one-content .step-one-button .button-arrow {
+  display: none !important;
+}
+
+/* Glossy plastic 3D look for HMS LOGIN button */
+.step-one-content .step-one-button.step-one-button {
+  border-radius: 28px !important;
+  background: linear-gradient(180deg, #e8ff9a 0%, #b6f23a 25%, #8fdc1a 55%, #6cc000 100%) !important;
+  border: 2px solid #3f8a00 !important;
+  box-shadow:
+    inset 0 3px 2px rgba(255, 255, 255, 0.85),
+    inset 0 -6px 10px rgba(0, 80, 0, 0.35),
+    0 7px 0 #3a7d00,
+    0 12px 22px rgba(0, 0, 0, 0.45) !important;
+  transition: transform 0.08s ease, box-shadow 0.08s ease !important;
+}
+
+.step-one-content .step-one-button.step-one-button:active {
+  transform: translateY(4px) !important;
+  box-shadow:
+    inset 0 3px 2px rgba(255, 255, 255, 0.85),
+    inset 0 -6px 10px rgba(0, 80, 0, 0.35),
+    0 3px 0 #3a7d00,
+    0 6px 12px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Top glossy shine */
+.step-one-content .step-one-button.step-one-button::after {
+  display: block !important;
+  content: "" !important;
+  position: absolute !important;
+  top: 6px !important;
+  left: 8% !important;
+  width: 84% !important;
+  height: 38% !important;
+  border-radius: 22px !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.05)) !important;
+  transform: none !important;
+  animation: none !important;
+  pointer-events: none !important;
+}
+
+/* Logo inside green button: button is the positioning parent */
+.step-one-content .step-one-button.step-one-button {
+  position: relative !important;
+  overflow: hidden !important;
+  padding-left: 96px !important;
+  padding-right: 24px !important;
+}
+
+.step-one-content .step-one-button.step-one-button::before {
+  left: 12px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 68px !important;
+  height: 68px !important;
+  z-index: 2 !important;
+}
+
+.step-one-content .step-one-button .step-one-label {
+  position: relative !important;
+  z-index: 1 !important;
+  width: 100% !important;
+  text-align: center !important;
+}
+
+/* Logo visible on top, shine behind text */
+.step-one-content .step-one-button.step-one-button::before {
+  display: block !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  z-index: 5 !important;
+  background-image: url("/hms-logo.png") !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  left: 12px !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 68px !important;
+  height: 68px !important;
+}
+
+.step-one-content .step-one-button.step-one-button::after {
+  z-index: 0 !important;
+  opacity: 0.6 !important;
+}
+
+.step-one-content .step-one-button .step-one-label {
+  z-index: 3 !important;
+}
+
+.step-one-content .step-one-button .step-one-label-en,
+.step-one-content .step-one-button .step-one-label-hi {
+  color: #0b1a00 !important;
+  -webkit-text-fill-color: #0b1a00 !important;
+  text-shadow: none !important;
+}
+
+/* Super Admin gold shield drawn with CSS (no image file needed) */
+.step-one-content {
+  position: relative !important;
+}
+
+.step-one-content::before {
+  content: "SUPER\A ADMIN" !important;
+  white-space: pre !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  position: absolute !important;
+  left: 50% !important;
+  bottom: 100% !important;
+  transform: translateX(-50%) !important;
+  width: 150px !important;
+  height: 180px !important;
+  margin-bottom: -22px !important;
+  padding-top: 40px !important;
+  box-sizing: border-box !important;
+  background: linear-gradient(160deg, #fff3b0 0%, #e8b93a 35%, #b07d12 70%, #f6d56b 100%) !important;
+  clip-path: polygon(50% 0%, 100% 14%, 100% 55%, 50% 100%, 0% 55%, 0% 14%) !important;
+  border: none !important;
+  color: #4a2e00 !important;
+  font-family: "Georgia", serif !important;
+  font-weight: 900 !important;
+  font-size: 20px !important;
+  line-height: 1.05 !important;
+  text-align: center !important;
+  text-shadow: 0 1px 0 rgba(255, 245, 200, 0.7) !important;
+  filter: drop-shadow(0 0 12px rgba(255, 210, 90, 0.6)) !important;
+  pointer-events: none !important;
+  z-index: 3 !important;
+  animation: none !important;
+}
+
+/* Shield: attach to button label so it sits right above the HMS LOGIN button */
+.step-one-content::before {
+  content: none !important;
+  display: none !important;
+}
+
+.step-one-content .step-one-button.step-one-button {
+  overflow: visible !important;
+}
+
+.step-one-content .step-one-button .step-one-label::after {
+  content: "SUPER\A ADMIN" !important;
+  white-space: pre !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  position: absolute !important;
+  left: 50% !important;
+  top: -200px !important;
+  transform: translateX(-50%) !important;
+  width: 150px !important;
+  height: 180px !important;
+  box-sizing: border-box !important;
+  padding-top: 40px !important;
+  background: linear-gradient(160deg, #fff3b0 0%, #e8b93a 35%, #b07d12 70%, #f6d56b 100%) !important;
+  clip-path: polygon(50% 0%, 100% 14%, 100% 55%, 50% 100%, 0% 55%, 0% 14%) !important;
+  color: #4a2e00 !important;
+  font-family: "Georgia", serif !important;
+  font-weight: 900 !important;
+  font-size: 20px !important;
+  line-height: 1.05 !important;
+  text-align: center !important;
+  text-shadow: 0 1px 0 rgba(255, 245, 200, 0.7) !important;
+  filter: drop-shadow(0 0 12px rgba(255, 210, 90, 0.6)) !important;
+  pointer-events: none !important;
+  z-index: 6 !important;
+  animation: none !important;
+}
+
+/* Logo as button background (stays inside button) */
+.step-one-content .step-one-button.step-one-button::before {
+  content: none !important;
+  display: none !important;
+}
+
+.step-one-content .step-one-button.step-one-button {
+  background-image: url("/hms-logo.png"), linear-gradient(180deg, #e8ff9a 0%, #b6f23a 25%, #8fdc1a 55%, #6cc000 100%) !important;
+  background-size: 68px 68px, 100% 100% !important;
+  background-position: 14px center, 0 0 !important;
+  background-repeat: no-repeat, no-repeat !important;
+}
+
+/* Shield: move to be centred over the button */
+.step-one-content .step-one-button .step-one-label::after {
+  transform: translateX(calc(-50% - 44px)) !important;
+}
+
+/* Button logo: Super Admin settings ka logo (fallback: /hms-logo.png) */
+.step-one-content .step-one-button.step-one-button {
+  background-image: var(--sa-logo, url("/hms-logo.png")), linear-gradient(180deg, #e8ff9a 0%, #b6f23a 25%, #8fdc1a 55%, #6cc000 100%) !important;
+  background-size: 68px 68px, 100% 100% !important;
+  background-position: 14px center, 0 0 !important;
+  background-repeat: no-repeat, no-repeat !important;
+}
+
+/* Upar wala shield ab Super Admin settings ka real logo dikhayega */
+.step-one-content .step-one-button .step-one-label::after {
+  content: "" !important;
+  white-space: normal !important;
+  padding-top: 0 !important;
+  background-color: transparent !important;
+  background-image: var(--sa-logo, url("/hms-logo.png")) !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  clip-path: none !important;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45)) !important;
+  width: 150px !important;
+  height: 150px !important;
+  top: -170px !important;
+}
+
+/* Button logo: hamesha Super Admin settings ka logo (fallback: hms-logo.png) */
+.step-one-content .step-one-button.step-one-button {
+  background-image: var(--sa-logo, url("/hms-logo.png")), linear-gradient(180deg, #e8ff9a 0%, #b6f23a 25%, #8fdc1a 55%, #6cc000 100%) !important;
+  background-size: 72px auto, 100% 100% !important;
+  background-position: 12px center, 0 0 !important;
+  background-repeat: no-repeat, no-repeat !important;
+}

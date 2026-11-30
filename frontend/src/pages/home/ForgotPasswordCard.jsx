@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+﻿import React, { useState } from "react";
 import { createPortal } from "react-dom";
 import "./change-password-card.css";
 import SuccessPopup from "./SuccessPopup";
@@ -159,6 +159,7 @@ export default function ForgotPasswordCard({
       aria-labelledby="fpw-title"
     >
       <div className="cpw-card cpw-card-forced">
+        <button type="button" className="cpw-close-x" aria-label="बंद करें" onClick={() => onClose && onClose()}>×</button>
         <div className="cpw-icon" aria-hidden="true">
           <svg
             viewBox="0 0 24 24"
