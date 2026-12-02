@@ -1676,3 +1676,62 @@ html body .admin-card-overlay .admin-card.otp-card a {
   color: #9dffc0 !important;
   -webkit-text-fill-color: #9dffc0 !important;
 }
+
+/* ===== OTP button: plastic / glossy (login button jaisa) ===== */
+html body .admin-card-overlay .admin-card.otp-card button[type="submit"],
+html body .admin-card-overlay .admin-card.otp-card form > button:last-of-type {
+  position: relative !important;
+  overflow: hidden !important;
+  background-image: linear-gradient(180deg, #7dffa0 0%, #1fe55a 35%, #0bc13e 65%, #058a2b 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.85) !important;
+  border-radius: 999px !important;
+  color: #03240f !important;
+  -webkit-text-fill-color: #03240f !important;
+  font-weight: 800 !important;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.45) !important;
+  box-shadow:
+    inset 0 2px 3px rgba(255, 255, 255, 0.75),
+    inset 0 -6px 10px rgba(0, 90, 30, 0.45),
+    0 6px 0 #04661f,
+    0 10px 20px rgba(0, 0, 0, 0.45),
+    0 0 24px rgba(43, 255, 92, 0.55) !important;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.12s ease !important;
+}
+
+/* upar ki glossy patti */
+html body .admin-card-overlay .admin-card.otp-card button[type="submit"]::before,
+html body .admin-card-overlay .admin-card.otp-card form > button:last-of-type::before {
+  content: "" !important;
+  position: absolute !important;
+  top: 3px !important;
+  left: 8% !important;
+  width: 84% !important;
+  height: 42% !important;
+  border-radius: 999px !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.15)) !important;
+  pointer-events: none !important;
+}
+
+/* text aur arrow gloss ke upar rahe */
+html body .admin-card-overlay .admin-card.otp-card button[type="submit"] > *,
+html body .admin-card-overlay .admin-card.otp-card form > button:last-of-type > * {
+  position: relative !important;
+  z-index: 1 !important;
+}
+html body .admin-card-overlay .admin-card.otp-card button[type="submit"] svg,
+html body .admin-card-overlay .admin-card.otp-card button[type="submit"] svg * {
+  stroke: #03240f !important;
+}
+
+/* hover aur click par dabne ka effect */
+html body .admin-card-overlay .admin-card.otp-card button[type="submit"]:hover {
+  filter: brightness(1.08) !important;
+}
+html body .admin-card-overlay .admin-card.otp-card button[type="submit"]:active {
+  transform: translateY(4px) !important;
+  box-shadow:
+    inset 0 2px 3px rgba(255, 255, 255, 0.6),
+    inset 0 -4px 8px rgba(0, 90, 30, 0.45),
+    0 2px 0 #04661f,
+    0 0 18px rgba(43, 255, 92, 0.5) !important;
+}
