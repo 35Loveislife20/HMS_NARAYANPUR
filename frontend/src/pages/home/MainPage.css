@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Hind:wght@400;500;600;700&display=swap");
+﻿@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Hind:wght@400;500;600;700&display=swap");
 
 :root {
   --hms-bg: #00120d;
@@ -12602,13 +12602,13 @@ body {
 }
 
 .patient-hospital-dropdown-wrap label span {
-  color: #ff6b6b;
+  color: #6bffb0;
 }
 
 .patient-hospital-required {
   display: block;
   margin-top: 8px;
-  color: #ffb86b;
+  color: #d4ff6b;
   font-size: 11px;
 }
 

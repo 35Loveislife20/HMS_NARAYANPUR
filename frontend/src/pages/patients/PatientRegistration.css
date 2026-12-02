@@ -1,4 +1,4 @@
-/* =========================================================
+﻿/* =========================================================
    PATIENT REGISTRATION PAGE
 ========================================================= */
 
@@ -356,14 +356,14 @@
 
     border:
         1px solid
-        rgba(255, 90, 90, 0.4);
+        rgba(90, 255, 160, 0.4);
 
     border-radius: 9px;
 
-    color: #ffb3b3;
+    color: #b3ffd9;
 
     background:
-        rgba(255, 90, 90, 0.12);
+        rgba(90, 255, 160, 0.12);
 
     font-size: 13px;
 
@@ -375,7 +375,7 @@
 
     margin-top: 2px;
 
-    color: #ff7a7a;
+    color: #7affb0;
 }
 
 
@@ -501,7 +501,7 @@
 .patient-registration-form-group label span {
     margin-left: 3px;
 
-    color: #ff7a7a;
+    color: #7affb0;
 }
 
 
@@ -675,7 +675,7 @@
 }
 
 .patient-registration-required-note span:first-child {
-    color: #ff7a7a;
+    color: #7affb0;
 }
 
 

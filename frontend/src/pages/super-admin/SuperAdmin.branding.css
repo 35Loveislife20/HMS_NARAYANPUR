@@ -1,0 +1,28 @@
+﻿/* Branding cards: ek line mein, thode chhote */
+.branding-grid,
+[class*="branding-grid"] {
+  display: grid !important;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  gap: 10px !important;
+}
+
+.branding-grid > *,
+[class*="branding-grid"] > * {
+  min-width: 0 !important;
+  padding: 10px !important;
+  transform: scale(0.94);
+  transform-origin: top left;
+}
+/* Branding grid: 5 cards ek line mein */
+.settings-modal .settings-upload-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  gap: 8px !important;
+}
+
+.settings-modal .settings-upload-grid > .brand-card {
+  padding: 8px !important;
+}
+
+.settings-modal .brand-card .settings-upload-heading span {
+  font-size: 12px !important;
+}

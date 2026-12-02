@@ -1,4 +1,4 @@
-import React, {
+﻿import React, {
     useCallback,
     useEffect,
     useMemo,
@@ -62,6 +62,7 @@ import {
 } from "./locationData";
 
 import "./SuperAdmin.css";
+import "./SuperAdmin.branding.css";
 
 /* =========================================================
    API
@@ -8339,32 +8340,6 @@ function SuperAdmin() {
                                     disabled={settingsSaving}
                                 />
 
-                                <BrandingCard
-                                    title="Background Image"
-                                    hint="Login background"
-                                    previewClass="background-preview"
-                                    src={
-                                        backgroundImagePreview ||
-                                        brandUrls.background ||
-                                        resolveAssetUrl(settingsForm.backgroundImage)
-                                    }
-                                    alt="Background preview"
-                                    emptyText="No background selected"
-                                    inputRef={backgroundInputRef}
-                                    onFileChange={handleBackgroundImageChange}
-                                    uploadLabel="Choose Background"
-                                    canRemove={Boolean(
-                                        backgroundImageFile ||
-                                        brandUrls.background ||
-                                        settingsForm.backgroundImage
-                                    )}
-                                    onRemove={handleRemoveBackgroundImage}
-                                    urlDraft={urlDrafts.background}
-                                    onUrlDraftChange={(value) => setUrlDraft("background", value)}
-                                    onApplyUrl={() => applyBrandUrl("background")}
-                                    urlApplied={Boolean(brandUrls.background)}
-                                    disabled={settingsSaving}
-                                />
 
                                 <BrandingCard
                                     title="Digital Signature"
