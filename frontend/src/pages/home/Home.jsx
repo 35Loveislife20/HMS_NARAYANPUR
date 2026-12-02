@@ -1,4 +1,4 @@
-﻿import React, { useEffect, useMemo, useRef, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate } from "react-router-dom";
 import { installRefreshOnBack } from "./Refreshonback";
@@ -2563,7 +2563,7 @@ function Home() {
                     {!otpSent && (
                       <button
                         type="button"
-                        className="otp-send-button"
+                        className="otp-send-button login-submit-button"
                         onClick={sendOtp}
                         disabled={
                           authLoading

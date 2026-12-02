@@ -1,4 +1,4 @@
-﻿/* Login card: transparent inside, red border and glow */
+/* Login card: transparent inside, red border and glow */
 .admin-card,
 .admin-card.login-plaque-card {
   background: transparent !important;
@@ -1734,4 +1734,165 @@ html body .admin-card-overlay .admin-card.otp-card button[type="submit"]:active 
     inset 0 -4px 8px rgba(0, 90, 30, 0.45),
     0 2px 0 #04661f,
     0 0 18px rgba(43, 255, 92, 0.5) !important;
+}
+
+/* ===== OTP card v4: heading box hatao + send button plastic ===== */
+
+/* Heading/subtitle ke around ka box hatao */
+html body .admin-card-overlay .admin-card.otp-card.otp-card div:has(> h1),
+html body .admin-card-overlay .admin-card.otp-card.otp-card div:has(> h2),
+html body .admin-card-overlay .admin-card.otp-card.otp-card div:has(> h3) {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+}
+
+/* Send button: jisme arrow icon ho, par toggle aur close button nahi */
+html body .admin-card-overlay .admin-card.otp-card.otp-card button:has(svg):not(:is(div:has(> button + button) > button)):not([class*="close"]):not([aria-label*="lose"]) {
+  position: relative !important;
+  overflow: hidden !important;
+  background-color: #0bc13e !important;
+  background-image: linear-gradient(180deg, #7dffa0 0%, #1fe55a 35%, #0bc13e 65%, #058a2b 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.85) !important;
+  border-radius: 999px !important;
+  color: #03240f !important;
+  -webkit-text-fill-color: #03240f !important;
+  font-weight: 800 !important;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.45) !important;
+  box-shadow:
+    inset 0 2px 3px rgba(255, 255, 255, 0.75),
+    inset 0 -6px 10px rgba(0, 90, 30, 0.45),
+    0 6px 0 #04661f,
+    0 10px 20px rgba(0, 0, 0, 0.45),
+    0 0 24px rgba(43, 255, 92, 0.55) !important;
+  transition: transform 0.12s ease, filter 0.12s ease !important;
+}
+html body .admin-card-overlay .admin-card.otp-card.otp-card button:has(svg):not(:is(div:has(> button + button) > button)):not([class*="close"]):not([aria-label*="lose"])::before {
+  content: "" !important;
+  position: absolute !important;
+  top: 3px !important;
+  left: 8% !important;
+  width: 84% !important;
+  height: 42% !important;
+  border-radius: 999px !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.15)) !important;
+  pointer-events: none !important;
+}
+html body .admin-card-overlay .admin-card.otp-card.otp-card button:has(svg):not(:is(div:has(> button + button) > button)):not([class*="close"]):not([aria-label*="lose"]) > * {
+  position: relative !important;
+  z-index: 1 !important;
+}
+html body .admin-card-overlay .admin-card.otp-card.otp-card button:has(svg):not(:is(div:has(> button + button) > button)):not([class*="close"]):not([aria-label*="lose"]) svg,
+html body .admin-card-overlay .admin-card.otp-card.otp-card button:has(svg):not(:is(div:has(> button + button) > button)):not([class*="close"]):not([aria-label*="lose"]) svg * {
+  stroke: #03240f !important;
+  color: #03240f !important;
+}
+html body .admin-card-overlay .admin-card.otp-card.otp-card button:has(svg):not(:is(div:has(> button + button) > button)):not([class*="close"]):not([aria-label*="lose"]):hover {
+  filter: brightness(1.08) !important;
+}
+html body .admin-card-overlay .admin-card.otp-card.otp-card button:has(svg):not(:is(div:has(> button + button) > button)):not([class*="close"]):not([aria-label*="lose"]):active {
+  transform: translateY(4px) !important;
+  box-shadow:
+    inset 0 2px 3px rgba(255, 255, 255, 0.6),
+    inset 0 -4px 8px rgba(0, 90, 30, 0.45),
+    0 2px 0 #04661f,
+    0 0 18px rgba(43, 255, 92, 0.5) !important;
+}
+
+/* ===== OTP card v5: exact class names ===== */
+
+/* Heading ke around ka box hatao */
+html body .admin-card-overlay .admin-card.otp-card .admin-card-title {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+}
+
+/* ओटीपी भेजें button: plastic / glossy */
+html body .admin-card-overlay .admin-card.otp-card button.otp-send-button-disabled {
+  position: relative !important;
+  overflow: hidden !important;
+  background-color: #0bc13e !important;
+  background-image: linear-gradient(180deg, #7dffa0 0%, #1fe55a 35%, #0bc13e 65%, #058a2b 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.85) !important;
+  border-radius: 999px !important;
+  color: #03240f !important;
+  -webkit-text-fill-color: #03240f !important;
+  font-weight: 800 !important;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.45) !important;
+  box-shadow:
+    inset 0 2px 3px rgba(255, 255, 255, 0.75),
+    inset 0 -6px 10px rgba(0, 90, 30, 0.45),
+    0 6px 0 #04661f,
+    0 10px 20px rgba(0, 0, 0, 0.45),
+    0 0 24px rgba(43, 255, 92, 0.55) !important;
+  transition: transform 0.12s ease, filter 0.12s ease !important;
+}
+html body .admin-card-overlay .admin-card.otp-card button.otp-send-button-disabled::before {
+  content: "" !important;
+  position: absolute !important;
+  top: 3px !important;
+  left: 8% !important;
+  width: 84% !important;
+  height: 42% !important;
+  border-radius: 999px !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.15)) !important;
+  pointer-events: none !important;
+}
+html body .admin-card-overlay .admin-card.otp-card button.otp-send-button-disabled > * {
+  position: relative !important;
+  z-index: 1 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+html body .admin-card-overlay .admin-card.otp-card button.otp-send-button-disabled svg,
+html body .admin-card-overlay .admin-card.otp-card button.otp-send-button-disabled svg * {
+  stroke: #03240f !important;
+  color: #03240f !important;
+}
+html body .admin-card-overlay .admin-card.otp-card button.otp-send-button-disabled:hover:not(:disabled) {
+  filter: brightness(1.08) !important;
+}
+html body .admin-card-overlay .admin-card.otp-card button.otp-send-button-disabled:active:not(:disabled) {
+  transform: translateY(4px) !important;
+  box-shadow:
+    inset 0 2px 3px rgba(255, 255, 255, 0.6),
+    inset 0 -4px 8px rgba(0, 90, 30, 0.45),
+    0 2px 0 #04661f,
+    0 0 18px rgba(43, 255, 92, 0.5) !important;
+}
+
+/* Email / Mobile toggle: dark green, selected tab green */
+html body .admin-card-overlay .admin-card.otp-card .otp-method-options {
+  background: rgba(3, 30, 11, 0.9) !important;
+  border: 1px solid rgba(107, 255, 154, 0.55) !important;
+  border-radius: 14px !important;
+}
+html body .admin-card-overlay .admin-card.otp-card button.otp-method-button {
+  background: transparent !important;
+  color: #d6ffe6 !important;
+  -webkit-text-fill-color: #d6ffe6 !important;
+}
+html body .admin-card-overlay .admin-card.otp-card button.otp-method-button.active {
+  background-image: linear-gradient(135deg, #0a9a55, #055a33) !important;
+  border: 1px solid #6bff9a !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
+
+/* "OTP will be sent to" box */
+html body .admin-card-overlay .admin-card.otp-card .otp-destination {
+  background: rgba(3, 30, 11, 0.9) !important;
+  border: 1px solid rgba(107, 255, 154, 0.55) !important;
+  border-radius: 14px !important;
+}
+html body .admin-card-overlay .admin-card.otp-card .otp-destination span {
+  color: #9dffc0 !important;
+  -webkit-text-fill-color: #9dffc0 !important;
+}
+html body .admin-card-overlay .admin-card.otp-card .otp-destination strong {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
 }
