@@ -2034,3 +2034,36 @@ html body .admin-card-overlay .admin-card.otp-card.otp-card.otp-card .otp-msg-ri
 @media (max-width: 420px) {
   .otp-card .otp-info-row { grid-template-columns: 1fr; }
 }
+
+/* ---- success popup clarity ---- */
+.hms-success-backdrop {
+  background: rgba(0, 10, 5, 0.94) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  backdrop-filter: blur(8px) !important;
+}
+.hms-success-popup h3,
+.hms-success-popup p {
+  filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  animation: none !important;
+  transform: none !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+.hms-success-popup h3 {
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  letter-spacing: 0 !important;
+}
+.hms-success-popup p {
+  color: #eafff3 !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  line-height: 1.6 !important;
+  letter-spacing: 0 !important;
+  word-break: break-all;
+  max-width: 92vw;
+}
