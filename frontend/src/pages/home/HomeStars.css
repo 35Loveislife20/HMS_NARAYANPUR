@@ -1964,3 +1964,33 @@ html body .admin-card-overlay .admin-card.otp-card.otp-card.otp-card button.logi
   -webkit-text-fill-color: #022a0e !important;
   font-weight: 800 !important;
 }
+
+/* ===== OTP timer patti: text left, time right ===== */
+html body .admin-card-overlay .admin-card.otp-card.otp-card.otp-card .otp-countdown {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  text-align: left !important;
+  padding-left: 16px !important;
+  padding-right: 16px !important;
+}
+html body .admin-card-overlay .admin-card.otp-card.otp-card.otp-card .otp-countdown strong {
+  margin-left: auto !important;
+  text-align: right !important;
+}
+
+/* ===== OTP message patti: text left, email right ===== */
+html body .admin-card-overlay .admin-card.otp-card.otp-card.otp-card .otp-message:has(.otp-msg-left) {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 10px !important;
+  text-align: left !important;
+  padding-left: 16px !important;
+  padding-right: 16px !important;
+}
+html body .admin-card-overlay .admin-card.otp-card.otp-card.otp-card .otp-msg-right {
+  margin-left: auto !important;
+  text-align: right !important;
+  word-break: break-all !important;
+}

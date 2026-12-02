@@ -2674,7 +2674,7 @@ function Home() {
 
                         {otpMessage && (
                           <div className="login-message otp-message">
-                            {otpMessage}
+                            {(() => { const m = String(otpMessage).match(/^(OTP sent to)\s+(.+?)\.?$/); return m ? (<><span className="otp-msg-left">{m[1]}</span><strong className="otp-msg-right">{m[2]}</strong></>) : otpMessage; })()}
                           </div>
                         )}
 
