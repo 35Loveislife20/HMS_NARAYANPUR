@@ -590,3 +590,1089 @@ html body .step-one-button.step-one-button {
   background-position: 12px center, 0 0 !important;
   background-repeat: no-repeat, no-repeat !important;
 }
+
+/* Button icon: Super Admin settings ka logo (fallback: hms-logo.png) */
+.step-one-content .step-one-button.step-one-button {
+  background-image: var(--sa-logo, url("/hms-logo.png")), linear-gradient(180deg, #e8ff9a 0%, #b6f23a 25%, #8fdc1a 55%, #6cc000 100%) !important;
+  background-size: 74px auto, 100% 100% !important;
+  background-position: 10px center, 0 0 !important;
+  background-repeat: no-repeat, no-repeat !important;
+}
+
+/* HMS LOGIN button icon: SVG lock (no file needed) */
+.step-one-content .step-one-button.step-one-button {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%2323546f'/%3E%3Cpath d='M36 46V34a14 14 0 0 1 28 0v12' fill='none' stroke='%23f5b400' stroke-width='7'/%3E%3Crect x='28' y='44' width='44' height='34' rx='6' fill='%23f5b400'/%3E%3Ccircle cx='50' cy='58' r='5' fill='%231e1e1e'/%3E%3Crect x='48' y='58' width='4' height='10' fill='%231e1e1e'/%3E%3C/svg%3E"), linear-gradient(180deg, #e8ff9a 0%, #b6f23a 25%, #8fdc1a 55%, #6cc000 100%) !important;
+  background-size: 74px 74px, 100% 100% !important;
+  background-position: 10px center, 0 0 !important;
+  background-repeat: no-repeat, no-repeat !important;
+}
+
+/* Header heading: bold white Hindi font with glow (screenshot jaisa) */
+.home-header .heading-row h2 {
+  font-family: "Noto Sans Devanagari", "Mangal", "Nirmala UI", sans-serif !important;
+  font-weight: 800 !important;
+  font-size: 30px !important;
+  color: #ffffff !important;
+  letter-spacing: 0.3px !important;
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.45), 0 0 14px rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Login card title: bold Hindi font with glow */
+.admin-card-title,
+.admin-card-title * {
+  font-family: "Noto Sans Devanagari", "Mangal", "Nirmala UI", sans-serif !important;
+  font-weight: 800 !important;
+  color: #ffffff !important;
+  text-shadow: 0 0 8px rgba(255, 255, 255, 0.5), 0 0 18px rgba(255, 45, 85, 0.6) !important;
+}
+
+/* Labels: clear and bold */
+.login-form label {
+  font-weight: 700 !important;
+  letter-spacing: 0.5px !important;
+  color: #ffffff !important;
+}
+
+/* लॉगिन करें button: glossy red plastic 3D */
+.login-submit-button {
+  position: relative !important;
+  overflow: hidden !important;
+  border-radius: 28px !important;
+  border: 2px solid #7a0026 !important;
+  background: linear-gradient(180deg, #ff8fa6 0%, #ff2d55 35%, #d1003f 70%, #9e0030 100%) !important;
+  color: #ffffff !important;
+  font-weight: 800 !important;
+  font-size: 18px !important;
+  letter-spacing: 1px !important;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4) !important;
+  box-shadow:
+    inset 0 3px 2px rgba(255, 255, 255, 0.6),
+    inset 0 -6px 10px rgba(80, 0, 20, 0.45),
+    0 7px 0 #7a0026,
+    0 12px 22px rgba(0, 0, 0, 0.5) !important;
+  transition: transform 0.08s ease, box-shadow 0.08s ease !important;
+}
+
+.login-submit-button:hover {
+  filter: brightness(1.08) !important;
+}
+
+.login-submit-button:active {
+  transform: translateY(4px) !important;
+  box-shadow:
+    inset 0 3px 2px rgba(255, 255, 255, 0.6),
+    inset 0 -6px 10px rgba(80, 0, 20, 0.45),
+    0 3px 0 #7a0026,
+    0 6px 12px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Top glossy shine on login button */
+.login-submit-button::after {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  top: 5px !important;
+  left: 8% !important;
+  width: 84% !important;
+  height: 38% !important;
+  border-radius: 22px !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.05)) !important;
+  pointer-events: none !important;
+}
+
+/* Red theme: dropdown + input boxes (login card) */
+.field-box,
+.ss-control {
+  background: linear-gradient(180deg, rgba(70, 0, 20, 0.75), rgba(30, 0, 10, 0.8)) !important;
+  border: 1px solid rgba(255, 77, 109, 0.6) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 210, 220, 0.15), 0 0 12px rgba(255, 45, 85, 0.25) !important;
+  color: #ffffff !important;
+}
+
+.field-box input,
+.field-box input::placeholder,
+.ss-control input,
+.ss-value {
+  background: transparent !important;
+  color: #ffffff !important;
+}
+
+.field-box input::placeholder,
+.ss-placeholder {
+  color: #ffb3c1 !important;
+  opacity: 0.85 !important;
+}
+
+.field-icon,
+.ss-arrow {
+  color: #ff7a95 !important;
+  border-color: #ff7a95 !important;
+}
+
+.ss-menu {
+  background: linear-gradient(180deg, rgba(60, 0, 18, 0.96), rgba(25, 0, 8, 0.98)) !important;
+  border: 1px solid rgba(255, 77, 109, 0.6) !important;
+  box-shadow: 0 10px 30px rgba(255, 45, 85, 0.35) !important;
+}
+
+.ss-search,
+.ss-search input {
+  background: rgba(40, 0, 12, 0.7) !important;
+  border-color: rgba(255, 77, 109, 0.5) !important;
+  color: #ffffff !important;
+}
+
+.ss-list li,
+.ss-option {
+  color: #ffffff !important;
+}
+
+.ss-list li:hover,
+.ss-list li.active,
+.ss-list li[aria-selected="true"],
+.ss-option:hover {
+  background: linear-gradient(90deg, rgba(255, 45, 85, 0.55), rgba(255, 45, 85, 0.15)) !important;
+  border-left-color: #ff4d6d !important;
+}
+
+.ss-empty {
+  color: #ffb3c1 !important;
+}
+
+/* Login button: spacing se overlap hatao, rang theme ke hisaab se */
+.login-actions {
+  margin-top: 18px !important;
+  margin-bottom: 14px !important;
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+.login-submit-button {
+  margin-bottom: 12px !important;
+  background: linear-gradient(180deg, #ff6a86 0%, #ff2d55 40%, #c8003d 75%, #9e0030 100%) !important;
+  box-shadow:
+    inset 0 3px 2px rgba(255, 255, 255, 0.55),
+    inset 0 -5px 8px rgba(80, 0, 20, 0.4),
+    0 5px 0 #7a0026,
+    0 10px 18px rgba(0, 0, 0, 0.45) !important;
+}
+
+.login-submit-button:active {
+  transform: translateY(3px) !important;
+  box-shadow:
+    inset 0 3px 2px rgba(255, 255, 255, 0.55),
+    inset 0 -5px 8px rgba(80, 0, 20, 0.4),
+    0 2px 0 #7a0026,
+    0 6px 10px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Security text ko button se alag rakho */
+.login-card-overlay-enter .login-submit-button + *,
+.login-form + * {
+  margin-top: 10px !important;
+}
+
+/* FINAL: लॉगिन करें button, screenshot jaisa red glossy plastic */
+.login-submit-button {
+  position: relative !important;
+  overflow: hidden !important;
+  height: 52px !important;
+  border-radius: 999px !important;
+  border: 1px solid #ffb3c1 !important;
+  background: linear-gradient(180deg, #ff7a96 0%, #ff3360 45%, #e0104a 75%, #b8002f 100%) !important;
+  color: #ffffff !important;
+  font-size: 18px !important;
+  font-weight: 800 !important;
+  letter-spacing: 1px !important;
+  text-shadow: 0 1px 2px rgba(90, 0, 20, 0.6) !important;
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.5),
+    inset 0 -4px 6px rgba(90, 0, 20, 0.45),
+    0 5px 0 #8a0025,
+    0 10px 18px rgba(0, 0, 0, 0.45) !important;
+  transition: transform 0.08s ease, box-shadow 0.08s ease !important;
+}
+
+.login-submit-button::after {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  top: 6px !important;
+  left: 6% !important;
+  width: 88% !important;
+  height: 40% !important;
+  border-radius: 999px !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.12)) !important;
+  pointer-events: none !important;
+}
+
+.login-submit-button:hover {
+  filter: brightness(1.06) !important;
+}
+
+.login-submit-button:active {
+  transform: translateY(3px) !important;
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.5),
+    inset 0 -4px 6px rgba(90, 0, 20, 0.45),
+    0 2px 0 #8a0025,
+    0 6px 10px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Video color: green (hue-rotate 120deg) */
+video#hms-bg-video {
+  filter: hue-rotate(120deg) saturate(1.1) !important;
+}
+
+/* GREEN THEME: login/forgot cards ke bache hue red accents */
+.login-submit-button,
+.cpw-submit,
+.card-close-button,
+.login-close-top,
+.cpw-close-x {
+  background: linear-gradient(180deg, #9dff6b 0%, #2bff5c 40%, #00c23a 75%, #008a2a 100%) !important;
+  border-color: #b8ffd0 !important;
+  color: #03140a !important;
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.55),
+    inset 0 -4px 6px rgba(0, 60, 20, 0.45),
+    0 5px 0 #006b22,
+    0 10px 18px rgba(0, 0, 0, 0.45) !important;
+}
+
+.login-submit-button::after,
+.cpw-submit::after {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.12)) !important;
+}
+
+.login-submit-button,
+.login-submit-button span {
+  text-shadow: 0 1px 2px rgba(0, 40, 10, 0.5) !important;
+}
+
+.login-submit-button:active,
+.cpw-submit:active {
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.55),
+    inset 0 -4px 6px rgba(0, 60, 20, 0.45),
+    0 2px 0 #006b22,
+    0 6px 10px rgba(0, 0, 0, 0.4) !important;
+}
+
+.cpw-card,
+.cpw-card-forced,
+.admin-card,
+.admin-card.login-plaque-card {
+  border-color: #6bff9a !important;
+  box-shadow: 0 0 30px rgba(43, 255, 92, 0.4) !important;
+}
+
+.cpw-icon,
+.admin-logo-circle {
+  border-color: #6bff9a !important;
+  box-shadow: 0 0 18px rgba(43, 255, 92, 0.55) !important;
+}
+
+.cpw-icon,
+.cpw-icon svg {
+  color: #7dffb0 !important;
+  stroke: #7dffb0 !important;
+}
+
+.login-form input,
+.login-form select,
+.cpw-card input,
+.field-box,
+.ss-control,
+.cpw-input-wrap {
+  border-color: rgba(107, 255, 154, 0.55) !important;
+}
+
+.field-icon,
+.ss-arrow,
+.field-icon svg {
+  color: #7dffb0 !important;
+  border-color: #7dffb0 !important;
+  stroke: #7dffb0 !important;
+}
+
+.login-form a,
+.cpw-secondary {
+  color: #7dffb0 !important;
+}
+
+.login-message,
+.cpw-message-error {
+  color: #b8ffd0 !important;
+}
+
+.ss-list li:hover,
+.ss-list li.active,
+.ss-list li[aria-selected="true"],
+.ss-option:hover {
+  background: linear-gradient(90deg, rgba(43, 255, 92, 0.5), rgba(43, 255, 92, 0.12)) !important;
+  border-left-color: #6bff9a !important;
+}
+
+/* Dropdown (role/hospital) menu + box: green */
+.ss-menu {
+  background: linear-gradient(180deg, rgba(4, 40, 14, 0.97), rgba(2, 18, 6, 0.98)) !important;
+  border: 1px solid rgba(107, 255, 154, 0.6) !important;
+  box-shadow: 0 10px 30px rgba(43, 255, 92, 0.35) !important;
+}
+
+.ss-control,
+.ss-control.field-box,
+.ss.ss-open .ss-control,
+.field-box.ss-control {
+  background: linear-gradient(180deg, rgba(4, 50, 18, 0.75), rgba(2, 25, 8, 0.85)) !important;
+  border-color: rgba(107, 255, 154, 0.6) !important;
+}
+
+.ss-list li:hover,
+.ss-list li.active,
+.ss-list li[aria-selected="true"] {
+  background: linear-gradient(90deg, rgba(43, 255, 92, 0.5), rgba(43, 255, 92, 0.12)) !important;
+  border-left-color: #6bff9a !important;
+}
+
+/* Login button ka text dark green, safed nahi, taaki dikhe */
+.login-submit-button,
+.login-submit-button span {
+  color: #03140a !important;
+  -webkit-text-fill-color: #03140a !important;
+}
+
+/* Forgot password email box: green border */
+.cpw-input-wrap,
+.cpw-card input,
+.cpw-card .cpw-input-wrap {
+  border-color: rgba(107, 255, 154, 0.6) !important;
+  box-shadow: 0 0 12px rgba(43, 255, 92, 0.25) !important;
+}
+
+/* Halka red bache hue selectors: green */
+.login-submit-button:disabled {
+  background: linear-gradient(180deg, #7dffb0, #2bff5c 60%, #00c23a) !important;
+  color: #03140a !important;
+  opacity: 0.75 !important;
+}
+
+.home-page .admin-card .otp-input-box input {
+  border-color: rgba(107, 255, 154, 0.6) !important;
+  color: #ffffff !important;
+}
+
+.home-page .admin-card.login-plaque-card:not(.otp-card) .remember-check {
+  background: rgba(43, 255, 92, 0.15) !important;
+  border-color: #6bff9a !important;
+}
+
+@media (max-width: 480px) {
+  .login-submit-button {
+    background: linear-gradient(180deg, #9dff6b 0%, #2bff5c 40%, #00c23a 75%, #008a2a 100%) !important;
+  }
+}
+
+/* Header login button (सुपर एडमिन / HMS लॉगिन): green glossy plastic */
+.hms-login-btn {
+  position: relative !important;
+  overflow: hidden !important;
+  border-radius: 999px !important;
+  border: 1px solid #b8ffd0 !important;
+  background: linear-gradient(180deg, #9dff6b 0%, #2bff5c 40%, #00c23a 75%, #008a2a 100%) !important;
+  color: #03140a !important;
+  font-weight: 800 !important;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.45) !important;
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.55),
+    inset 0 -4px 6px rgba(0, 60, 20, 0.45),
+    0 4px 0 #006b22,
+    0 8px 14px rgba(0, 0, 0, 0.45) !important;
+  transition: transform 0.08s ease, box-shadow 0.08s ease !important;
+}
+
+.hms-login-btn::after {
+  content: "" !important;
+  position: absolute !important;
+  top: 4px !important;
+  left: 8% !important;
+  width: 84% !important;
+  height: 40% !important;
+  border-radius: 999px !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.1)) !important;
+  pointer-events: none !important;
+}
+
+.hms-login-btn:active {
+  transform: translateY(3px) !important;
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.55),
+    inset 0 -4px 6px rgba(0, 60, 20, 0.45),
+    0 1px 0 #006b22,
+    0 4px 8px rgba(0, 0, 0, 0.4) !important;
+}
+
+.hms-login-btn span,
+.hms-login-btn svg {
+  color: #03140a !important;
+  stroke: #03140a !important;
+}
+
+/* Header button: .main-page ke saare purane rules ko harane wala override */
+.main-page .hms-login-btn,
+.main-page .hms-login-btn.is-guest,
+.main-page .hms-login-btn.is-authenticated,
+.main-page .hms-login-btn:hover,
+.main-page .hms-login-btn.is-guest:hover,
+.main-page .hms-login-btn.is-authenticated:hover {
+  position: relative !important;
+  overflow: hidden !important;
+  border-radius: 999px !important;
+  border: 1px solid #b8ffd0 !important;
+  background: linear-gradient(180deg, #9dff6b 0%, #2bff5c 40%, #00c23a 75%, #008a2a 100%) !important;
+  color: #03140a !important;
+  font-weight: 800 !important;
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.55),
+    inset 0 -4px 6px rgba(0, 60, 20, 0.45),
+    0 4px 0 #006b22,
+    0 8px 14px rgba(0, 0, 0, 0.45) !important;
+}
+
+.main-page .hms-login-btn span,
+.main-page .hms-login-btn svg,
+.main-page .hms-login-btn.is-guest svg,
+.main-page .hms-login-btn.is-authenticated svg {
+  color: #03140a !important;
+  stroke: #03140a !important;
+}
+
+.main-page .hms-login-btn:active {
+  transform: translateY(3px) !important;
+  box-shadow:
+    inset 0 2px 1px rgba(255, 255, 255, 0.55),
+    inset 0 -4px 6px rgba(0, 60, 20, 0.45),
+    0 1px 0 #006b22,
+    0 4px 8px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Video sirf Home (login) page par */
+#hms-bg-video {
+  display: none !important;
+}
+body:has(.home-page) #hms-bg-video {
+  display: block !important;
+}
+
+/* Login page HMS LOGIN button: glossy plastic 3D */
+.step-one-content .step-one-button.step-one-button {
+  position: relative !important;
+  overflow: hidden !important;
+  border-radius: 28px !important;
+  border: 2px solid #3f8a00 !important;
+  background: linear-gradient(180deg, #f2ffc4 0%, #b8f52e 22%, #8fdc1a 55%, #6cc000 85%, #55a500 100%) !important;
+  box-shadow:
+    inset 0 3px 2px rgba(255, 255, 255, 0.9),
+    inset 0 -8px 12px rgba(0, 70, 0, 0.35),
+    0 8px 0 #3a7d00,
+    0 14px 24px rgba(0, 0, 0, 0.5) !important;
+  transition: transform 0.08s ease, box-shadow 0.08s ease !important;
+}
+
+.step-one-content .step-one-button.step-one-button::after {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  top: 6px !important;
+  left: 6% !important;
+  width: 88% !important;
+  height: 38% !important;
+  border-radius: 22px !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.08)) !important;
+  pointer-events: none !important;
+  z-index: 1 !important;
+}
+
+.step-one-content .step-one-button.step-one-button:hover {
+  filter: brightness(1.05) !important;
+}
+
+.step-one-content .step-one-button.step-one-button:active {
+  transform: translateY(5px) !important;
+  box-shadow:
+    inset 0 3px 2px rgba(255, 255, 255, 0.9),
+    inset 0 -8px 12px rgba(0, 70, 0, 0.35),
+    0 3px 0 #3a7d00,
+    0 8px 14px rgba(0, 0, 0, 0.45) !important;
+}
+
+/* Login labels: clear and bold */
+.login-form label {
+  font-weight: 700 !important;
+  letter-spacing: 0.5px !important;
+  color: #ffffff !important;
+}
+
+/* Login button: lock icon wapas (plastic background ke saath) */
+.step-one-content .step-one-button.step-one-button {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%2323546f'/%3E%3Cpath d='M36 46V34a14 14 0 0 1 28 0v12' fill='none' stroke='%23f5b400' stroke-width='7'/%3E%3Crect x='28' y='44' width='44' height='34' rx='6' fill='%23f5b400'/%3E%3Ccircle cx='50' cy='58' r='5' fill='%231e1e1e'/%3E%3Crect x='48' y='58' width='4' height='10' fill='%231e1e1e'/%3E%3C/svg%3E"), linear-gradient(180deg, #f2ffc4 0%, #b8f52e 22%, #8fdc1a 55%, #6cc000 85%, #55a500 100%) !important;
+  background-size: 74px 74px, 100% 100% !important;
+  background-position: 10px center, 0 0 !important;
+  background-repeat: no-repeat, no-repeat !important;
+}
+
+/* Top center emblem wapas: Super Admin settings logo (fallback: hms-logo.png) */
+.step-one-content .step-one-button .step-one-label::after {
+  content: "" !important;
+  display: block !important;
+  position: absolute !important;
+  left: 50% !important;
+  top: -170px !important;
+  transform: translateX(-50%) !important;
+  width: 150px !important;
+  height: 150px !important;
+  padding-top: 0 !important;
+  background-color: transparent !important;
+  background-image: var(--sa-logo, url("/hms-logo.png")) !important;
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  clip-path: none !important;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45)) !important;
+  pointer-events: none !important;
+  z-index: 6 !important;
+  animation: none !important;
+}
+
+/* Top emblem: button ke aur paas (Super Admin settings ka logo) */
+.step-one-content .step-one-button .step-one-label::after {
+  top: -128px !important;
+}
+
+/* Top emblem: button ke upar thoda gap (overlap nahi) */
+.step-one-content .step-one-button .step-one-label::after {
+  top: -162px !important;
+}
+
+/* Button ka overflow visible: upar wala emblem clip na ho */
+.step-one-content .step-one-button.step-one-button {
+  overflow: visible !important;
+}
+
+.step-one-content .step-one-button .step-one-label::after {
+  display: block !important;
+  content: "" !important;
+  top: -162px !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Top logo: button ke center par */
+.step-one-content .step-one-button .step-one-label::after {
+  left: calc(50% - 43px) !important;
+}
+
+/* Login card: sab input/dropdown boxes ek jaisa green (andar ka maroon hata do) */
+.login-form .field-box,
+.login-form .ss-control {
+  background: linear-gradient(180deg, rgba(4, 50, 18, 0.75), rgba(2, 25, 8, 0.85)) !important;
+  border: 1px solid rgba(107, 255, 154, 0.6) !important;
+}
+
+.login-form .field-box *:not(svg):not(path),
+.login-form .ss-control *:not(svg):not(path),
+.login-form .field-icon,
+.login-form .field-box::before,
+.login-form .field-box::after,
+.login-form .ss-control::before,
+.login-form .ss-control::after {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  border-color: transparent !important;
+}
+
+.login-form .field-box input,
+.login-form .ss-control input {
+  color: #ffffff !important;
+  background: transparent !important;
+}
+
+.login-form .field-icon svg,
+.login-form .field-box button svg,
+.login-form .ss-arrow {
+  color: #7dffb0 !important;
+  stroke: #7dffb0 !important;
+}
+
+/* Button text: upar se cut na ho, saaf Hindi font */
+.login-submit-button,
+.cpw-submit,
+.cpw-secondary,
+.login-form a {
+  font-family: "Noto Sans Devanagari", "Nirmala UI", "Mangal", sans-serif !important;
+  font-weight: 700 !important;
+  line-height: 1.6 !important;
+  letter-spacing: 0.3px !important;
+  padding-top: 4px !important;
+  padding-bottom: 6px !important;
+  overflow: visible !important;
+}
+
+.login-submit-button > *,
+.login-submit-button span,
+.cpw-submit > *,
+.cpw-submit span {
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+.login-submit-button::after,
+.cpw-submit::after {
+  z-index: 1 !important;
+}
+
+.cpw-secondary,
+.login-form a {
+  font-size: 16px !important;
+}
+
+/* Close (×) button: glossy green plastic circle */
+.card-close-button,
+.login-close-top,
+.cpw-close-x {
+  width: 42px !important;
+  height: 42px !important;
+  min-width: 42px !important;
+  border-radius: 50% !important;
+  padding: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  position: absolute !important;
+  color: #03140a !important;
+  font-size: 22px !important;
+  font-weight: 800 !important;
+  line-height: 1 !important;
+  border: 1px solid #b8ffd0 !important;
+  background: radial-gradient(circle at 50% 30%, #d9ffe0 0%, #4dff7a 35%, #13c74a 70%, #007d2c 100%) !important;
+  box-shadow:
+    inset 0 2px 2px rgba(255, 255, 255, 0.6),
+    inset 0 -3px 4px rgba(0, 60, 20, 0.45),
+    0 4px 0 #005a20,
+    0 8px 14px rgba(0, 0, 0, 0.45) !important;
+  overflow: hidden !important;
+}
+
+.card-close-button::after,
+.login-close-top::after,
+.cpw-close-x::after {
+  content: "" !important;
+  position: absolute !important;
+  top: 4px !important;
+  left: 15% !important;
+  width: 70% !important;
+  height: 35% !important;
+  border-radius: 50% !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.05)) !important;
+  pointer-events: none !important;
+}
+
+.card-close-button:active,
+.login-close-top:active,
+.cpw-close-x:active {
+  transform: translateY(2px) !important;
+  box-shadow:
+    inset 0 2px 2px rgba(255, 255, 255, 0.6),
+    0 2px 0 #005a20,
+    0 4px 8px rgba(0, 0, 0, 0.4) !important;
+}
+
+/* Close (×) button: saaf, halka glossy green */
+.card-close-button,
+.login-close-top,
+.cpw-close-x {
+  width: 38px !important;
+  height: 38px !important;
+  min-width: 38px !important;
+  border-radius: 50% !important;
+  border: 2px solid #0a6b2a !important;
+  background: linear-gradient(180deg, #7dff9e 0%, #22d652 55%, #0a9a36 100%) !important;
+  color: #03140a !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  box-shadow: 0 2px 0 #06521f, 0 4px 6px rgba(0, 0, 0, 0.35) !important;
+  filter: none !important;
+  text-shadow: none !important;
+}
+
+.card-close-button::after,
+.login-close-top::after,
+.cpw-close-x::after {
+  top: 3px !important;
+  left: 18% !important;
+  width: 64% !important;
+  height: 30% !important;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0)) !important;
+}
+
+.card-close-button:hover,
+.login-close-top:hover,
+.cpw-close-x:hover {
+  filter: brightness(1.05) !important;
+  box-shadow: 0 2px 0 #06521f, 0 4px 6px rgba(0, 0, 0, 0.35) !important;
+}
+
+/* Close (×) button: aur chhota, kam glow */
+.card-close-button,
+.login-close-top,
+.cpw-close-x {
+  width: 30px !important;
+  height: 30px !important;
+  min-width: 30px !important;
+  font-size: 15px !important;
+  border: 1px solid #0a6b2a !important;
+  box-shadow: 0 1px 0 #06521f !important;
+}
+
+.card-close-button::after,
+.login-close-top::after,
+.cpw-close-x::after {
+  top: 2px !important;
+  height: 25% !important;
+  opacity: 0.6 !important;
+}
+
+/* Login successful popup: card hatao, sirf icon aur text */
+.hms-success-backdrop {
+  background: rgba(0, 0, 0, 0.35) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.hms-success-popup {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  padding: 0 !important;
+}
+
+.hms-success-popup::before,
+.hms-success-popup::after {
+  display: none !important;
+  content: none !important;
+}
+
+.hms-success-check {
+  box-shadow: 0 0 22px rgba(43, 255, 92, 0.7) !important;
+}
+
+.hms-success-popup h3 {
+  color: #eafff2 !important;
+  text-shadow: 0 0 10px rgba(43, 255, 92, 0.8), 0 2px 4px rgba(0, 0, 0, 0.6) !important;
+}
+
+/* Success popup khulne par peeche ka background blur */
+.hms-success-backdrop {
+  background: rgba(0, 0, 0, 0.25) !important;
+  backdrop-filter: blur(8px) saturate(1.1) !important;
+  -webkit-backdrop-filter: blur(8px) saturate(1.1) !important;
+}
+
+/* OTP verification card: login jaisa dark green theme */
+.otp-card,
+.admin-card.otp-card {
+  background: linear-gradient(160deg, rgba(4, 40, 14, 0.9), rgba(2, 18, 6, 0.95)) !important;
+  border-color: #6bff9a !important;
+  box-shadow: 0 0 30px rgba(43, 255, 92, 0.4) !important;
+}
+
+.otp-card .admin-card-title,
+.otp-card .admin-card-title *,
+.otp-card h2,
+.otp-card h3 {
+  color: #ffffff !important;
+  text-shadow: 0 0 12px rgba(43, 255, 92, 0.55) !important;
+}
+
+.otp-card p,
+.otp-card .otp-subtitle,
+.otp-card label {
+  color: #d6ffe6 !important;
+}
+
+.otp-card .otp-tab,
+.otp-card [class*="tab"] {
+  background: rgba(4, 50, 18, 0.7) !important;
+  border-color: rgba(107, 255, 154, 0.5) !important;
+  color: #d6ffe6 !important;
+}
+
+.otp-card .otp-tab.active,
+.otp-card [class*="tab"][class*="active"] {
+  background: linear-gradient(180deg, #2bff5c, #00a83a) !important;
+  color: #03140a !important;
+  border-color: #b8ffd0 !important;
+}
+
+.otp-card .otp-info,
+.otp-card [class*="otp-target"],
+.otp-card [class*="field"] {
+  background: rgba(4, 50, 18, 0.6) !important;
+  border-color: rgba(107, 255, 154, 0.5) !important;
+  color: #ffffff !important;
+}
+
+.otp-card .otp-verify-button,
+.otp-card .login-submit-button,
+.otp-card button[type="submit"],
+.otp-card .otp-send-button {
+  background: linear-gradient(180deg, #9dff6b 0%, #2bff5c 40%, #00c23a 75%, #008a2a 100%) !important;
+  color: #03140a !important;
+  border-color: #b8ffd0 !important;
+  box-shadow: 0 5px 0 #006b22, 0 10px 18px rgba(0, 0, 0, 0.45) !important;
+}
+
+.otp-card .otp-back-link,
+.otp-card a {
+  color: #7dffb0 !important;
+}
+
+/* OTP card: poora card dark green (white background hatao) */
+html body .home-page .admin-card.otp-card,
+html body .home-page .otp-card-enter.otp-card,
+html body .admin-card-overlay .admin-card.otp-card {
+  background: linear-gradient(160deg, rgba(4, 40, 14, 0.92), rgba(2, 18, 6, 0.96)) !important;
+  background-color: rgba(4, 40, 14, 0.92) !important;
+  border: 1px solid #6bff9a !important;
+  box-shadow: 0 0 30px rgba(43, 255, 92, 0.4) !important;
+}
+
+html body .home-page .admin-card.otp-card *:not(input):not(button):not(svg):not(path) {
+  background-color: transparent !important;
+  background-image: none !important;
+  border-color: rgba(107, 255, 154, 0.35) !important;
+}
+
+html body .home-page .admin-card.otp-card h1,
+html body .home-page .admin-card.otp-card h2,
+html body .home-page .admin-card.otp-card h3 {
+  color: #ffffff !important;
+  text-shadow: 0 0 12px rgba(43, 255, 92, 0.55) !important;
+}
+
+html body .home-page .admin-card.otp-card p,
+html body .home-page .admin-card.otp-card label {
+  color: #d6ffe6 !important;
+}
+
+/* OTP card: heading, back link, toggle, info box fix */
+html body .home-page .admin-card.otp-card,
+html body .admin-card-overlay .admin-card.otp-card {
+  --otp-text: #eafff2;
+}
+
+html body .admin-card-overlay .admin-card.otp-card h1,
+html body .admin-card-overlay .admin-card.otp-card h2,
+html body .admin-card-overlay .admin-card.otp-card h3,
+html body .admin-card-overlay .admin-card.otp-card [class*="title"],
+html body .admin-card-overlay .admin-card.otp-card [class*="heading"] {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background: none !important;
+  text-shadow: 0 0 14px rgba(43, 255, 92, 0.7) !important;
+}
+
+html body .admin-card-overlay .admin-card.otp-card a,
+html body .admin-card-overlay .admin-card.otp-card [class*="back"],
+html body .admin-card-overlay .admin-card.otp-card [class*="link"] {
+  color: #9dffc0 !important;
+  -webkit-text-fill-color: #9dffc0 !important;
+}
+
+/* Email / Mobile toggle */
+html body .admin-card-overlay .admin-card.otp-card [class*="toggle"],
+html body .admin-card-overlay .admin-card.otp-card [class*="tab"] {
+  background: rgba(4, 40, 14, 0.85) !important;
+  border: 1px solid rgba(107, 255, 154, 0.45) !important;
+}
+html body .admin-card-overlay .admin-card.otp-card [class*="toggle"] button,
+html body .admin-card-overlay .admin-card.otp-card [class*="tab"] button {
+  background: transparent !important;
+  color: #d6ffe6 !important;
+}
+html body .admin-card-overlay .admin-card.otp-card [class*="toggle"] button.active,
+html body .admin-card-overlay .admin-card.otp-card [class*="tab"] button.active,
+html body .admin-card-overlay .admin-card.otp-card [class*="toggle"] button[aria-selected="true"] {
+  background: linear-gradient(135deg, #0a7a45, #055a33) !important;
+  color: #ffffff !important;
+  border: 1px solid #6bff9a !important;
+}
+
+/* "OTP will be sent to" box */
+html body .admin-card-overlay .admin-card.otp-card [class*="info"],
+html body .admin-card-overlay .admin-card.otp-card [class*="sent"],
+html body .admin-card-overlay .admin-card.otp-card [class*="target"],
+html body .admin-card-overlay .admin-card.otp-card [class*="masked"] {
+  background: rgba(4, 40, 14, 0.85) !important;
+  border: 1px solid rgba(107, 255, 154, 0.45) !important;
+  color: #d6ffe6 !important;
+}
+
+/* ===== OTP card = Login card style (Image 1) ===== */
+
+/* Email / Mobile toggle container */
+html body .admin-card-overlay .admin-card.otp-card div:has(> button + button) {
+  background: linear-gradient(180deg, rgba(4, 40, 14, 0.9), rgba(2, 18, 6, 0.95)) !important;
+  border: 1px solid rgba(107, 255, 154, 0.55) !important;
+  border-radius: 14px !important;
+}
+html body .admin-card-overlay .admin-card.otp-card div:has(> button + button) > button:not([class*="active"]):not([class*="selected"]):not([aria-selected="true"]):not([aria-pressed="true"]) {
+  background: transparent !important;
+  color: #d6ffe6 !important;
+  -webkit-text-fill-color: #d6ffe6 !important;
+}
+html body .admin-card-overlay .admin-card.otp-card div:has(> button + button) > button svg,
+html body .admin-card-overlay .admin-card.otp-card div:has(> button + button) > button svg * {
+  color: #d6ffe6 !important;
+  stroke: currentColor !important;
+}
+
+/* "OTP will be sent to" box (leaf container with text) */
+html body .admin-card-overlay .admin-card.otp-card div:has(> *):not(:has(div)):not(:has(button)):not(:has(input)):not(:has(img)):not(:has(svg)) {
+  background: linear-gradient(180deg, rgba(4, 40, 14, 0.9), rgba(2, 18, 6, 0.95)) !important;
+  border: 1px solid rgba(107, 255, 154, 0.55) !important;
+  border-radius: 14px !important;
+  box-shadow: inset 0 0 12px rgba(43, 255, 92, 0.12) !important;
+}
+html body .admin-card-overlay .admin-card.otp-card div:has(> *):not(:has(div)):not(:has(button)):not(:has(input)):not(:has(img)):not(:has(svg)) > * {
+  color: #9dffc0 !important;
+  -webkit-text-fill-color: #9dffc0 !important;
+  background: transparent !important;
+}
+/* masked email / number: safed aur bold */
+html body .admin-card-overlay .admin-card.otp-card div:has(> *):not(:has(div)):not(:has(button)):not(:has(input)):not(:has(img)):not(:has(svg)) > *:last-child {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-weight: 700 !important;
+}
+
+/* Inputs (OTP boxes, phone etc.) */
+html body .admin-card-overlay .admin-card.otp-card input {
+  background: linear-gradient(180deg, rgba(4, 40, 14, 0.9), rgba(2, 18, 6, 0.95)) !important;
+  border: 1px solid rgba(107, 255, 154, 0.55) !important;
+  border-radius: 14px !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+html body .admin-card-overlay .admin-card.otp-card input:focus {
+  outline: none !important;
+  border-color: #6bff9a !important;
+  box-shadow: 0 0 14px rgba(43, 255, 92, 0.5) !important;
+}
+
+/* Labels */
+html body .admin-card-overlay .admin-card.otp-card label {
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.3px !important;
+}
+
+/* Main button: bright green pill (login button jaisa) */
+html body .admin-card-overlay .admin-card.otp-card button[type="submit"],
+html body .admin-card-overlay .admin-card.otp-card form > button:last-of-type {
+  background: linear-gradient(180deg, #4dff7c 0%, #0bd143 55%, #068a2c 100%) !important;
+  color: #03240f !important;
+  -webkit-text-fill-color: #03240f !important;
+  border: 1px solid rgba(255, 255, 255, 0.7) !important;
+  border-radius: 999px !important;
+  font-weight: 800 !important;
+  box-shadow: 0 6px 0 #04661f, 0 0 22px rgba(43, 255, 92, 0.55) !important;
+}
+html body .admin-card-overlay .admin-card.otp-card button[type="submit"] svg,
+html body .admin-card-overlay .admin-card.otp-card button[type="submit"] svg * {
+  color: #03240f !important;
+  stroke: #03240f !important;
+}
+
+/* ===== OTP card v3: structure-based, login-card look ===== */
+
+/* 1) Card ke andar sab kuch pehle transparent */
+html body .admin-card-overlay .admin-card.otp-card *:not(input):not(svg):not(svg *):not(img) {
+  background-image: none !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+/* 2) Toggle aur "OTP will be sent to" box (jin divs ke andar koi aur div nahi) */
+html body .admin-card-overlay .admin-card.otp-card div:not(:has(div)):not(:has(input)):not(:has(img)):not(:empty) {
+  background-color: rgba(3, 30, 11, 0.9) !important;
+  border: 1px solid rgba(107, 255, 154, 0.55) !important;
+  border-radius: 14px !important;
+  box-shadow: inset 0 0 12px rgba(43, 255, 92, 0.12) !important;
+}
+
+/* 3) Text colours */
+html body .admin-card-overlay .admin-card.otp-card,
+html body .admin-card-overlay .admin-card.otp-card p,
+html body .admin-card-overlay .admin-card.otp-card span,
+html body .admin-card-overlay .admin-card.otp-card div,
+html body .admin-card-overlay .admin-card.otp-card label,
+html body .admin-card-overlay .admin-card.otp-card button {
+  color: #e6fff0 !important;
+  -webkit-text-fill-color: #e6fff0 !important;
+}
+html body .admin-card-overlay .admin-card.otp-card button svg,
+html body .admin-card-overlay .admin-card.otp-card button svg * {
+  stroke: currentColor !important;
+}
+
+/* 4) Selected tab (Email) */
+html body .admin-card-overlay .admin-card.otp-card button[class*="active"],
+html body .admin-card-overlay .admin-card.otp-card button[class*="selected"],
+html body .admin-card-overlay .admin-card.otp-card button[aria-selected="true"],
+html body .admin-card-overlay .admin-card.otp-card button[aria-pressed="true"] {
+  background-image: linear-gradient(135deg, #0a9a55, #055a33) !important;
+  border: 1px solid #6bff9a !important;
+  border-radius: 12px !important;
+  box-shadow: 0 0 14px rgba(43, 255, 92, 0.45) !important;
+}
+
+/* 5) Inputs */
+html body .admin-card-overlay .admin-card.otp-card input {
+  background: rgba(3, 30, 11, 0.9) !important;
+  border: 1px solid rgba(107, 255, 154, 0.55) !important;
+  border-radius: 14px !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
+
+/* 6) Main button: bright green pill */
+html body .admin-card-overlay .admin-card.otp-card button[type="submit"] {
+  background-image: linear-gradient(180deg, #4dff7c 0%, #0bd143 55%, #068a2c 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.7) !important;
+  border-radius: 999px !important;
+  color: #03240f !important;
+  -webkit-text-fill-color: #03240f !important;
+  font-weight: 800 !important;
+  box-shadow: 0 6px 0 #04661f, 0 0 22px rgba(43, 255, 92, 0.55) !important;
+}
+
+/* 7) Heading aur back link */
+html body .admin-card-overlay .admin-card.otp-card h1,
+html body .admin-card-overlay .admin-card.otp-card h2,
+html body .admin-card-overlay .admin-card.otp-card h3 {
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  text-shadow: 0 0 14px rgba(43, 255, 92, 0.7) !important;
+}
+html body .admin-card-overlay .admin-card.otp-card a {
+  color: #9dffc0 !important;
+  -webkit-text-fill-color: #9dffc0 !important;
+}
