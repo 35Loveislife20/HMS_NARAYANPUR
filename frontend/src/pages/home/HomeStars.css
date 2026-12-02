@@ -1994,3 +1994,43 @@ html body .admin-card-overlay .admin-card.otp-card.otp-card.otp-card .otp-msg-ri
   text-align: right !important;
   word-break: break-all !important;
 }
+
+/* ---- OTP UI fixes v2 ---- */
+
+/* input ke andar extra border/line hatao, border sirf otp-input-box par rahe */
+.otp-input-box input,
+.otp-input-box input:focus,
+.otp-input-box input:focus-visible {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+/* timer + message: ek row, do column */
+.otp-card .otp-info-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  align-items: stretch;
+}
+.otp-card .otp-info-row > :only-child { grid-column: 1 / -1; }
+.otp-card .otp-info-row .otp-countdown,
+.otp-card .otp-info-row .otp-message {
+  margin: 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2px;
+}
+.otp-card .otp-info-row .otp-msg-right {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+@media (max-width: 420px) {
+  .otp-card .otp-info-row { grid-template-columns: 1fr; }
+}
