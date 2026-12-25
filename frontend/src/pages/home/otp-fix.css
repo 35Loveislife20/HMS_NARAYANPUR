@@ -1,0 +1,124 @@
+﻿html body .home-page .otp-card .otp-info-row,
+html body .admin-card-overlay .admin-card.otp-card .otp-info-row {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  grid-template-columns: none !important;
+  width: 100% !important;
+  margin: 8px 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  background: none !important;
+  box-shadow: none !important;
+}
+
+html body .home-page .otp-card .otp-info-row .otp-countdown,
+html body .admin-card-overlay .admin-card.otp-card .otp-info-row .otp-countdown {
+  width: 100% !important;
+  text-align: center !important;
+  border: none !important;
+  background: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  font-size: 14px !important;
+  color: #bff7d4 !important;
+}
+
+html body .home-page .otp-card .otp-info-row .otp-countdown strong,
+html body .admin-card-overlay .admin-card.otp-card .otp-info-row .otp-countdown strong {
+  display: block !important;
+  font-size: 16px !important;
+  color: #ffffff !important;
+}
+
+html body .home-page .otp-card .otp-info-row .otp-dest-email,
+html body .admin-card-overlay .admin-card.otp-card .otp-info-row .otp-dest-email {
+  width: 100% !important;
+  text-align: center !important;
+  font-size: 14px !important;
+  color: #bff7d4 !important;
+  word-break: break-all !important;
+  border: none !important;
+  background: none !important;
+}
+
+html body .admin-card-overlay .admin-card.otp-card .otp-dest-preview {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  width: 100% !important;
+  margin: 0 0 10px !important;
+  padding: 0 !important;
+  border: none !important;
+  background: none !important;
+  box-shadow: none !important;
+  text-align: center !important;
+  color: #bff7d4 !important;
+  font-size: 13px !important;
+}
+
+html body .admin-card-overlay .admin-card.otp-card .otp-dest-preview strong {
+  color: #ffffff !important;
+  font-size: 15px !important;
+  word-break: break-all !important;
+}
+
+html body .admin-card-overlay .admin-card.otp-card .otp-dest-preview,
+html body .admin-card-overlay .admin-card.otp-card .otp-dest-email,
+html body .admin-card-overlay .admin-card.otp-card .otp-info-row,
+html body .admin-card-overlay .admin-card.otp-card .otp-countdown {
+  border: 0 !important;
+  border-width: 0 !important;
+  border-image: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: none !important;
+}
+
+html body .admin-card-overlay .admin-card.otp-card div:not(.otp-card-keep),
+html body .admin-card-overlay .admin-card.otp-card strong {
+  border-style: none !important;
+  border-width: 0 !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+html body .admin-card-overlay .admin-card.otp-card .otp-method-section div,
+html body .admin-card-overlay .admin-card.otp-card .otp-method-button,
+html body .admin-card-overlay .admin-card.otp-card .otp-input-box,
+html body .admin-card-overlay .admin-card.otp-card .field-box,
+html body .admin-card-overlay .admin-card.otp-card .admin-logo-circle {
+}
+
+html body .admin-card-overlay .admin-card.otp-card .otp-dest-preview::before,
+html body .admin-card-overlay .admin-card.otp-card .otp-dest-preview::after,
+html body .admin-card-overlay .admin-card.otp-card .otp-dest-email::before,
+html body .admin-card-overlay .admin-card.otp-card .otp-dest-email::after,
+html body .admin-card-overlay .admin-card.otp-card .otp-info-row::before,
+html body .admin-card-overlay .admin-card.otp-card .otp-info-row::after {
+  content: none !important;
+  display: none !important;
+  border: 0 !important;
+  background: none !important;
+}
+
+html body .admin-card-overlay .admin-card.otp-card .otp-dest-preview {
+  border: 0 !important;
+  outline: 0 !important;
+  border-image: none !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
+
+#otp-email-box,
+#otp-countdown-box {
+  border: 0 !important;
+  border-style: none !important;
+  border-width: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  background-image: none !important;
+}

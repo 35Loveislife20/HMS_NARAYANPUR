@@ -1,3 +1,4 @@
+﻿import "./otp-fix.css";
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate } from "react-router-dom";
@@ -2548,18 +2549,10 @@ function Home() {
 
                     </div>
 
-                    <div className="otp-destination">
 
-                      <span>
-                        OTP will be sent to
-                      </span>
-
-                      <strong>
-                        {otpDestination}
-                      </strong>
-
+                    <div id="otp-email-box" className="otp-dest-email otp-dest-preview">
+                      <strong>{otpDestination}</strong>
                     </div>
-
                     {!otpSent && (
                       <button
                         type="button"
@@ -2657,28 +2650,26 @@ function Home() {
 
                         </div>
 
-                        <div className="otp-info-row">
-                        <div
-                          className={
-                            otpSecondsLeft <= 30
-                              ? "otp-countdown danger"
-                              : "otp-countdown"
-                          }
-                        >
-                          ओटीपी समाप्त होने में{" "}
-                          <strong>
-                            {formatOtpTime(
-                              otpSecondsLeft
-                            )}
-                          </strong>
-                        </div>
+                          <div className="otp-info-row">
+                            <div id="otp-countdown-box"
+                              className={
+                                otpSecondsLeft <= 30
+                                  ? "otp-countdown danger"
+                                  : "otp-countdown"
+                              }
+                            >
+                              ओटीपी समाप्त होने में{" "}
+                              <strong>
+                                {formatOtpTime(
+                                  otpSecondsLeft
+                                )}
+                              </strong>
+                            </div>
 
-                        {otpMessage && (
-                          <div className="login-message otp-message">
-                            {(() => { const m = String(otpMessage).match(/^(OTP sent to)\s+(.+?)\.?$/); return m ? (<><span className="otp-msg-left">{m[1]}</span><strong className="otp-msg-right">{m[2]}</strong></>) : otpMessage; })()}
+                            <div className="otp-dest-email">
+                              <strong>{otpDestination}</strong>
+                            </div>
                           </div>
-                        )}
-                        </div>
 
                         <button
                           type="submit"
@@ -2740,3 +2731,4 @@ function Home() {
 }
 
 export default Home;
+
