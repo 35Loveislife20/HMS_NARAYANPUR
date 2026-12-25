@@ -7882,3 +7882,36 @@ form:has(.otp-resend-button) button[type="submit"]:disabled {
     opacity: 0.6 !important;
     cursor: not-allowed !important;
 }
+
+/* OTP buttons: side by side, red and green */
+:is(#_a, html) :is(#_b, body) form:has(.otp-resend-button) {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    column-gap: 12px !important;
+}
+
+:is(#_a, html) :is(#_b, body) form:has(.otp-resend-button) > * {
+    grid-column: 1 / -1;
+}
+
+:is(#_a, html) :is(#_b, body) form:has(.otp-resend-button) > button[type="submit"] {
+    grid-column: 1 !important;
+}
+
+:is(#_a, html) :is(#_b, body) form:has(.otp-resend-button) > .otp-resend-button {
+    grid-column: 2 !important;
+}
+
+:is(#_a, html) :is(#_b, body) form:has(.otp-resend-button) button[type="submit"] {
+    background: #d20f0f !important;
+    border: none !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+}
+
+:is(#_a, html) :is(#_b, body) form .otp-resend-button {
+    background: #4caf16 !important;
+    border: none !important;
+    border-radius: 6px !important;
+    box-shadow: none !important;
+}
