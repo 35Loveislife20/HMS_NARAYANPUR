@@ -1,4 +1,4 @@
-﻿import "./otp-fix.css";
+import "./otp-fix.css";
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useNavigate } from "react-router-dom";
@@ -2666,9 +2666,6 @@ function Home() {
                               </strong>
                             </div>
 
-                            <div className="otp-dest-email">
-                              <strong>{otpDestination}</strong>
-                            </div>
                           </div>
 
                         <button
