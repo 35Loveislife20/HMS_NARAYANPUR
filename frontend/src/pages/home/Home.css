@@ -7834,3 +7834,51 @@ form .otp-resend-button:disabled,
 form:has(.otp-resend-button) button[type="submit"]:disabled {
     background: #3f5f4f !important;
 }
+
+/* OTP buttons: 3D button look */
+:is(#_a, html) :is(#_b, body) form .otp-resend-button,
+:is(#_a, html) :is(#_b, body) form:has(.otp-resend-button) button[type="submit"] {
+    width: 100% !important;
+    height: 48px !important;
+    min-height: 48px !important;
+    padding: 0 16px !important;
+    margin-bottom: 8px !important;
+    border-radius: 10px !important;
+    cursor: pointer !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    text-shadow: none !important;
+    opacity: 1 !important;
+    filter: none !important;
+    transition: transform 0.1s, box-shadow 0.1s !important;
+}
+
+/* Verify: solid button */
+:is(#_a, html) :is(#_b, body) form:has(.otp-resend-button) button[type="submit"] {
+    background: linear-gradient(#1fae63, #0f7a43) !important;
+    border: 1px solid #4ee89a !important;
+    box-shadow: 0 5px 0 #064526, 0 8px 14px rgba(0, 0, 0, 0.5) !important;
+}
+
+/* Resend: outline button */
+:is(#_a, html) :is(#_b, body) form .otp-resend-button {
+    background: #0a2a1a !important;
+    border: 2px solid #35d07f !important;
+    box-shadow: 0 4px 0 #0f5c36 !important;
+}
+
+:is(#_a, html) :is(#_b, body) form:has(.otp-resend-button) button:is([type="submit"], .otp-resend-button):hover:not(:disabled) {
+    filter: brightness(1.15) !important;
+}
+
+:is(#_a, html) :is(#_b, body) form:has(.otp-resend-button) button:is([type="submit"], .otp-resend-button):active:not(:disabled) {
+    transform: translateY(4px) !important;
+    box-shadow: 0 1px 0 #064526 !important;
+}
+
+:is(#_a, html) :is(#_b, body) form:has(.otp-resend-button) button:is([type="submit"], .otp-resend-button):disabled {
+    opacity: 0.6 !important;
+    cursor: not-allowed !important;
+}
