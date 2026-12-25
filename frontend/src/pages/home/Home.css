@@ -7800,3 +7800,37 @@ select:focus-visible {
 .hms-watermark {
   display: none !important;
 }
+
+/* OTP buttons: clear text */
+form:has(.otp-resend-button) button[type="submit"],
+form .otp-resend-button {
+    background: #0b7a45 !important;
+    color: #ffffff !important;
+    opacity: 1 !important;
+    filter: none !important;
+    text-shadow: none !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+}
+
+form:has(.otp-resend-button) button[type="submit"]::before,
+form:has(.otp-resend-button) button[type="submit"]::after,
+form .otp-resend-button::before,
+form .otp-resend-button::after,
+form:has(.otp-resend-button) button[type="submit"] span:empty {
+    display: none !important;
+}
+
+form:has(.otp-resend-button) button[type="submit"] span {
+    position: relative;
+    z-index: 2;
+    background: transparent !important;
+    color: #ffffff !important;
+    -webkit-text-fill-color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+form .otp-resend-button:disabled,
+form:has(.otp-resend-button) button[type="submit"]:disabled {
+    background: #3f5f4f !important;
+}
